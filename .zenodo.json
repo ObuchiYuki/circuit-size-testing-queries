@@ -1,0 +1,55 @@
+{
+  "title": "Query Complexity of Testing Small Circuits over F_2",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>Testing whether a Boolean function on n variables has a fan-in-2 circuit of size at most s over the full binary basis (every gate charged) takes &Theta;(s log s) adaptive queries for constant &epsilon;, whenever 2<sup>n</sup> &ge; K s log(s+2), independently of n; the upper bound assumes Blais's junta-testing theorem (STOC 2009). The lower bound rests on one distribution on circuits of size O(n + q/log q) that fools every adaptive q-query algorithm, and covers the range s &ge; n; for large n the same bound follows from known theorems (Sa&#287;lam 2018 with Blais&ndash;Brody&ndash;Matulef, and Chakraborty&ndash;Garc&iacute;a-Soriano&ndash;Matsliah 2011). For multiplicative complexity, an unconditional one-sided non-adaptive tester uses O(((s+1)<sup>2</sup> + (s+1) log(2/&epsilon;))/&epsilon;) queries; assuming the Sherstov&ndash;Storozhenko communication lower bound for matrix rank, this is &Theta;(S<sup>2</sup>/&epsilon;) for non-adaptive testers in a parameter range, and adaptive testers need &Omega;(S<sup>2</sup> + S/&epsilon;). These are not circuit lower bounds for explicit functions. Developed with AI assistance and checked by AI models of two families; the proofs are on paper only; not peer-reviewed.</p>",
+  "creators": [
+    {
+      "name": "Obuchi, Yuki"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "property testing",
+    "query complexity",
+    "circuit size",
+    "multiplicative complexity",
+    "junta testing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2410.20094",
+      "relation": "cites",
+      "scheme": "arxiv",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1145/1536414.1536437",
+      "relation": "cites",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "arXiv:1808.06717",
+      "relation": "cites",
+      "scheme": "arxiv",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/ObuchiYuki/circuit-size-testing-queries",
+      "relation": "isSupplementedBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "references": [
+    "E. Blais. Testing juntas nearly optimally. STOC 2009.",
+    "A. A. Sherstov, A. A. Storozhenko. The communication complexity of approximating matrix rank. arXiv:2410.20094, 2024.",
+    "M. Saglam. Near log-convexity of measured heat in (discrete) time and consequences. FOCS 2018.",
+    "E. Blais, J. Brody, K. Matulef. Property testing lower bounds via communication complexity. Computational Complexity 21(2), 2012.",
+    "S. Chakraborty, D. Garcia-Soriano, A. Matsliah. Efficient sample extractors for juntas with applications. ICALP 2011.",
+    "A. E. Andreev, A. E. F. Clementi, J. D. P. Rolim. Optimal bounds for the approximation of Boolean functions and some applications. Theoret. Comput. Sci. 180, 1997."
+  ],
+  "version": "1.0.0"
+}

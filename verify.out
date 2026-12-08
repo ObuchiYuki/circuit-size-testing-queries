@@ -1,0 +1,18 @@
+verify.py: mode=default
+CONST = exact check of a numerical inequality used in a proof; SMALL = small-instance check, not a proof
+[PASS] SMALL Lemmas 1.1-1.2 (relevant variables <= s+1, counting bound): |C_0(2)|=4 maxrel=1; |C_1(2)|=16 maxrel=2; |C_2(2)|=16 maxrel=2; |C_0(3)|=5 maxrel=1; |C_1(3)|=38 maxrel=2; |C_2(3)|=152 maxrel=3 (0.0s)
+[PASS] SMALL Remark 3.1 (two-query counterexample, s=1, n=6): min acceptance over C_1(6) = 2/3 >= 2/3; uniform function rejected w.p. 1/2 (two distinct points) (0.0s)
+[PASS] SMALL Theorem A, exact (n=2, q=2, delta=2/5, all 4096 maps H_1): min over X,y of 2^l * Pr[f|_X=y] = 63/64 >= 1-delta = 3/5 (5.0s)
+[PASS] SMALL Theorem A rank lemma (event => full rank), random and structured sets: 766 runs with the event, 0 rank drops among them (0.4s)
+[PASS] CONST Part I constants (entropy, Stage 2-3 of Theorem C, Theorem B gaps, Section 2): all exact inequalities hold on their stated ranges/grids (0.0s)
+[PASS] SMALL Lemma 6.1 (count bound, Fourier dimension <= 2s+1): |M_1(4)|=1152<=65536, max Fourier span dim 3<=3; |M_2(3)|=256<=16777216 (0.1s)
+[PASS] SMALL Lemma 6.2 (fourth-moment identity, exact): identity and upper bound hold exactly on random rational h, n=3, d=1,2 (0.1s)
+[PASS] CONST Lemma 6.3 (tail probability < 29761/2^24 < 0.0018): value at eta=1/16: 0.001770 (0.0s)
+[PASS] CONST Lemma 7.1 numbers (cases (a),(b), p1, p2): 96 grid points (k, rho) (0.1s)
+[PASS] CONST Theorem 8.3 (d' contains every condition of Lemma 8.2 and Case B): 1260 grid points (k = 0..39, 100, 1000; eps = 2^-1..2^-30), floating-point logs (0.0s)
+[PASS] CONST Theorem T (query count t vs ((s+1)^2+(s+1)log(2/eps))/eps): ratio in [598, 2161] on the grid (arithmetic of the formula, not a growth claim) (0.0s)
+[PASS] CONST Theorems LB/LBad parameters (t, r, m, distance, TV and query bounds): 19321 (S, eps) pairs, S = 6..120 (1.6s)
+[PASS] SMALL Lemma 10.1(b) bent property and polar-form rank (r = 2, 3, all M): 174 invertible matrices (0.2s)
+[PASS] SMALL Theorem LBad Step 2 (coefficient distribution near uniform, 2r = 6): rho=1,j=0: 0.250<=0.250; rho=1,j=1: 0.312<=0.750; rho=2,j=0: 0.125<=0.125; rho=2,j=1: 0.141<=0.312; rho=3,j=0: 0.062<=0.062; rho=3,j=1: 0.066<=0.141 (0.1s)
+total 7.6s
+ALL PASS

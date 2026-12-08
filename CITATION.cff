@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this result, please cite it as below."
+type: software
+title: "Query Complexity of Testing Small Circuits over F_2"
+abstract: >-
+  Testing whether a Boolean function on n variables has a fan-in-2 circuit
+  of size at most s over the full binary basis (every gate charged) takes
+  Theta(s log s) adaptive queries for constant epsilon, whenever
+  2^n >= K s log(s+2), independently of n; the upper bound assumes Blais's
+  junta-testing theorem. The lower bound uses one distribution on circuits
+  of size O(n + q/log q) that fools every adaptive q-query algorithm, and it
+  covers the range s >= n; for large n the same bound follows from known
+  theorems. For multiplicative complexity, an unconditional one-sided
+  non-adaptive tester uses O(((s+1)^2 + (s+1) log(2/epsilon))/epsilon)
+  queries; assuming the Sherstov-Storozhenko rank lower bound this is
+  Theta(S^2/epsilon) for non-adaptive testers in a parameter range. Not
+  circuit lower bounds for explicit functions. Developed with AI assistance
+  and checked by AI models of two families; proofs on paper only; not
+  peer-reviewed.
+authors:
+  - given-names: Yuki
+    family-names: Obuchi
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/ObuchiYuki/circuit-size-testing-queries"
+url: "https://github.com/ObuchiYuki/circuit-size-testing-queries"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - property testing
+  - query complexity
+  - circuit size
+  - multiplicative complexity
+  - junta testing
